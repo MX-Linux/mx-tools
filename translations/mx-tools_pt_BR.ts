@@ -200,7 +200,7 @@ Tente pesquisar por um outro nome ou categoria</translation>
     <message>
         <location filename="../src/toolmodel.cpp" line="121"/>
         <source>Setup</source>
-        <translation>O ‘Raspberry Pi Config’ permite realizar as configurações do Raspberry Pi</translation>
+        <translation>Configuração</translation>
     </message>
     <message>
         <location filename="../src/toolmodel.cpp" line="124"/>

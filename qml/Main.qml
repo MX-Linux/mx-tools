@@ -125,10 +125,11 @@ ApplicationWindow {
             }
 
             ColumnLayout {
-                Layout.preferredWidth: root.compactNavigation ? 132 : 180
                 spacing: 1
 
                 Text {
+                    Layout.fillWidth: true
+                    elide: Text.ElideRight
                     text: qsTr("MX Tools")
                     color: root.primaryTextColor
                     font.pixelSize: root.baseFontSize + 7
@@ -136,6 +137,8 @@ ApplicationWindow {
                 }
                 Text {
                     visible: !root.compactNavigation
+                    Layout.fillWidth: true
+                    elide: Text.ElideRight
                     text: qsTr("System dashboard")
                     color: root.secondaryTextColor
                     font.pixelSize: Math.max(10, root.baseFontSize - 1)
@@ -146,8 +149,10 @@ ApplicationWindow {
 
             TextField {
                 id: searchField
-                Layout.preferredWidth: Math.min(380, root.width * 0.36)
+                Layout.fillWidth: true
                 Layout.minimumWidth: 210
+                Layout.preferredWidth: 210
+                Layout.maximumWidth: Math.min(380, root.width * 0.36)
                 Layout.preferredHeight: 44
                 leftPadding: 42
                 rightPadding: 38

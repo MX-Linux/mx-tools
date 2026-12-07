@@ -105,7 +105,9 @@ Button {
             }
 
             Text {
+                Layout.fillWidth: true
                 text: control.categoryName.toUpperCase()
+                elide: Text.ElideRight
                 color: control.accentColor
                 font.pixelSize: Math.max(9, control.font.pixelSize - 3)
                 font.weight: Font.DemiBold

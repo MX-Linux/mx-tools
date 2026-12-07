@@ -86,6 +86,21 @@ TestCase {
         wait(50)
     }
 
+    function test_longCategoryFitsCard() {
+        const category = "Long translated category ".repeat(5)
+        backend.setProperty(0, "category", category)
+        const grid = find(window.contentItem, item => item.cellWidth !== undefined)
+        const card = grid.currentItem
+        const label = find(card.contentItem, item => item.text === category.toUpperCase())
+        verify(label)
+        for (const condensed of [true, false]) {
+            window.condensedView = condensed
+            waitForPolish(window)
+            verify(label.truncated)
+            verify(label.mapToItem(card, label.width, 0).x <= card.width - card.rightPadding)
+        }
+    }
+
     function test_errorsQueueInOrder() {
         const dialog = find(window.contentItem, item => item.pending !== undefined)
         verify(dialog)
