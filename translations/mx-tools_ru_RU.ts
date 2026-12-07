@@ -5,58 +5,58 @@
     <name>Main</name>
     <message>
         <location filename="../qml/Main.qml" line="42"/>
-        <location filename="../qml/Main.qml" line="132"/>
-        <location filename="../qml/Main.qml" line="566"/>
+        <location filename="../qml/Main.qml" line="133"/>
+        <location filename="../qml/Main.qml" line="571"/>
         <source>MX Tools</source>
         <translation>Инструменты MX</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="139"/>
+        <location filename="../qml/Main.qml" line="142"/>
         <source>System dashboard</source>
         <translation>Панель управления системы</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="204"/>
+        <location filename="../qml/Main.qml" line="209"/>
         <source>Search tools and tasks…</source>
         <translation>Поиск инструментов и задач...</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="160"/>
+        <location filename="../qml/Main.qml" line="165"/>
         <source>Search tools</source>
         <translation>Поиск инструментов</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="217"/>
+        <location filename="../qml/Main.qml" line="222"/>
         <source>Clear search</source>
         <translation>Очистить поиск</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="226"/>
+        <location filename="../qml/Main.qml" line="231"/>
         <source>Manual</source>
         <translation>Руководство</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="231"/>
+        <location filename="../qml/Main.qml" line="236"/>
         <source>About</source>
         <translation>О программе</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="259"/>
+        <location filename="../qml/Main.qml" line="264"/>
         <source>CATEGORIES</source>
         <translation>КАТЕГОРИИ</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="378"/>
+        <location filename="../qml/Main.qml" line="383"/>
         <source>Condensed view</source>
         <translation>Компактный вид</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="391"/>
+        <location filename="../qml/Main.qml" line="396"/>
         <source>Show more tools at once</source>
         <translation>Отобразить больше инструментов</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="388"/>
+        <location filename="../qml/Main.qml" line="393"/>
         <source>Use condensed tool view</source>
         <translation>Используйте компактный вид инструментов</translation>
     </message>
@@ -72,27 +72,27 @@
         <translation>Они по-прежнему будут доступны в MX Инструменты</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="344"/>
+        <location filename="../qml/Main.qml" line="349"/>
         <source>Search results</source>
         <translation>Результаты поиска</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="346"/>
+        <location filename="../qml/Main.qml" line="351"/>
         <source>All tools</source>
         <translation>Все инструменты</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="355"/>
+        <location filename="../qml/Main.qml" line="360"/>
         <source>Results matching “%1”</source>
         <translation>Результаты, совпадающие “%1”</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="356"/>
+        <location filename="../qml/Main.qml" line="361"/>
         <source>Choose a tool to configure or maintain your system</source>
         <translation>Выберите инструмент для настройки или обслуживания вашей системы</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/Main.qml" line="363"/>
+        <location filename="../qml/Main.qml" line="368"/>
         <source>%n tool(s)</source>
         <translation>
             <numerusform>%n интсрумент</numerusform>
@@ -101,82 +101,82 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="406"/>
+        <location filename="../qml/Main.qml" line="411"/>
         <source>Hide categories</source>
         <translation>Скрыть категории</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="416"/>
+        <location filename="../qml/Main.qml" line="421"/>
         <source>Hide the category list</source>
         <translation>Скрыть список категорий</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="419"/>
+        <location filename="../qml/Main.qml" line="424"/>
         <source>Use the whole window for tools</source>
         <translation>Используйте всё окно для инструментов</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="509"/>
+        <location filename="../qml/Main.qml" line="514"/>
         <source>No tools found
 Try a different search or category.</source>
         <translation>Инструменты не найдены
 Попробуйте другой поиск или категорию.</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="538"/>
+        <location filename="../qml/Main.qml" line="543"/>
         <source>About MX Tools</source>
         <translation>О программе MX Инструменты</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="573"/>
+        <location filename="../qml/Main.qml" line="578"/>
         <source>Version %1</source>
         <translation>Версия %1</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="579"/>
+        <location filename="../qml/Main.qml" line="584"/>
         <source>A focused collection of configuration and maintenance tools for MX Linux.</source>
         <translation>Специализированный набор инструментов для настройки и обслуживания MX Linux.</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="588"/>
+        <location filename="../qml/Main.qml" line="593"/>
         <source>Website</source>
         <translation>Веб-сайт</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="592"/>
+        <location filename="../qml/Main.qml" line="597"/>
         <source>License</source>
         <translation>Лицензия</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="596"/>
+        <location filename="../qml/Main.qml" line="601"/>
         <source>Changelog</source>
         <translation>Список изменений</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="602"/>
+        <location filename="../qml/Main.qml" line="607"/>
         <source>Copyright © MX Linux</source>
-        <translation>Copyright © MX Linux</translation>
+        <translation>Авторское право © MX Linux</translation>
     </message>
 </context>
 <context>
     <name>ToolCard</name>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="130"/>
+        <location filename="../qml/components/ToolCard.qml" line="132"/>
         <source>Unpin %1</source>
         <translation>Открепить %1</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="130"/>
+        <location filename="../qml/components/ToolCard.qml" line="132"/>
         <source>Pin %1</source>
         <translation>Закрепить %1</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="171"/>
+        <location filename="../qml/components/ToolCard.qml" line="173"/>
         <source>Unpin tool</source>
         <translation>Инструмент открепления</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="171"/>
+        <location filename="../qml/components/ToolCard.qml" line="173"/>
         <source>Pin tool</source>
         <translation>Инструмент прикрепления</translation>
     </message>

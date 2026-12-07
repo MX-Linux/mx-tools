@@ -1,3 +1,11 @@
+mx-tools (26.12) mx; urgency=medium
+
+  * Keep long category names inside their tool cards
+  * Keep the search box from covering the app title in narrow windows
+  * Show “Configuração” as the Setup category name in Brazilian Portuguese
+
+ -- Adrian <adrian@mxlinux.org>  Mon, 07 Dec 2026 13:03:05 -0500
+
 mx-tools (26.11.2) mx; urgency=medium
 
   * Open MX Tools on X11 even when the graphics driver cannot start OpenGL

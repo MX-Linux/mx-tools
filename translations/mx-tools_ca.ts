@@ -5,58 +5,58 @@
     <name>Main</name>
     <message>
         <location filename="../qml/Main.qml" line="42"/>
-        <location filename="../qml/Main.qml" line="132"/>
-        <location filename="../qml/Main.qml" line="566"/>
+        <location filename="../qml/Main.qml" line="133"/>
+        <location filename="../qml/Main.qml" line="571"/>
         <source>MX Tools</source>
         <translation>Eines de l&apos;MX</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="139"/>
+        <location filename="../qml/Main.qml" line="142"/>
         <source>System dashboard</source>
         <translation>Consola del sistema</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="204"/>
+        <location filename="../qml/Main.qml" line="209"/>
         <source>Search tools and tasks…</source>
         <translation>Eines de cerca i tasques...</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="160"/>
+        <location filename="../qml/Main.qml" line="165"/>
         <source>Search tools</source>
         <translation>Eines de cerca</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="217"/>
+        <location filename="../qml/Main.qml" line="222"/>
         <source>Clear search</source>
         <translation>Neteja la cerca</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="226"/>
+        <location filename="../qml/Main.qml" line="231"/>
         <source>Manual</source>
         <translation>Manual</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="231"/>
+        <location filename="../qml/Main.qml" line="236"/>
         <source>About</source>
         <translation>Quant a </translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="259"/>
+        <location filename="../qml/Main.qml" line="264"/>
         <source>CATEGORIES</source>
         <translation>CATEGORIES</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="378"/>
+        <location filename="../qml/Main.qml" line="383"/>
         <source>Condensed view</source>
         <translation>Vista condensada</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="391"/>
+        <location filename="../qml/Main.qml" line="396"/>
         <source>Show more tools at once</source>
         <translation>Mostra més eines alhora</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="388"/>
+        <location filename="../qml/Main.qml" line="393"/>
         <source>Use condensed tool view</source>
         <translation>Usa la vista compacta de l&apos;eina</translation>
     </message>
@@ -72,27 +72,27 @@
         <translation>Encara estaran disponibles aquí, a les Eines MX</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="344"/>
+        <location filename="../qml/Main.qml" line="349"/>
         <source>Search results</source>
         <translation>Resultats de la cerca</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="346"/>
+        <location filename="../qml/Main.qml" line="351"/>
         <source>All tools</source>
         <translation>Totes les eines</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="355"/>
+        <location filename="../qml/Main.qml" line="360"/>
         <source>Results matching “%1”</source>
         <translation>Resultats que coincideixen amb «%1»</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="356"/>
+        <location filename="../qml/Main.qml" line="361"/>
         <source>Choose a tool to configure or maintain your system</source>
         <translation>Trieu una eina per configurar o mantenir el sistema.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/Main.qml" line="363"/>
+        <location filename="../qml/Main.qml" line="368"/>
         <source>%n tool(s)</source>
         <translation>
             <numerusform>%n eina</numerusform>
@@ -100,59 +100,59 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="406"/>
+        <location filename="../qml/Main.qml" line="411"/>
         <source>Hide categories</source>
         <translation>Amaga les categories</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="416"/>
+        <location filename="../qml/Main.qml" line="421"/>
         <source>Hide the category list</source>
         <translation>Amaga la llista de categories</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="419"/>
+        <location filename="../qml/Main.qml" line="424"/>
         <source>Use the whole window for tools</source>
         <translation>Us la finestra sencera per les eines</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="509"/>
+        <location filename="../qml/Main.qml" line="514"/>
         <source>No tools found
 Try a different search or category.</source>
         <translation>No s&apos;ha trobat cap eina.
 Proveu una altra cerca o categoria.</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="538"/>
+        <location filename="../qml/Main.qml" line="543"/>
         <source>About MX Tools</source>
         <translation>Quant a MX Tools </translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="573"/>
+        <location filename="../qml/Main.qml" line="578"/>
         <source>Version %1</source>
         <translation>Versió %1</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="579"/>
+        <location filename="../qml/Main.qml" line="584"/>
         <source>A focused collection of configuration and maintenance tools for MX Linux.</source>
         <translation>Una selecció específica d&apos;eines de configuració i manteniment per a MX Linux.</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="588"/>
+        <location filename="../qml/Main.qml" line="593"/>
         <source>Website</source>
         <translation>Lloc web</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="592"/>
+        <location filename="../qml/Main.qml" line="597"/>
         <source>License</source>
         <translation>Llicència</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="596"/>
+        <location filename="../qml/Main.qml" line="601"/>
         <source>Changelog</source>
         <translation>Registre de canvis</translation>
     </message>
     <message>
-        <location filename="../qml/Main.qml" line="602"/>
+        <location filename="../qml/Main.qml" line="607"/>
         <source>Copyright © MX Linux</source>
         <translation>Copyright © MX Linux</translation>
     </message>
@@ -160,22 +160,22 @@ Proveu una altra cerca o categoria.</translation>
 <context>
     <name>ToolCard</name>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="130"/>
+        <location filename="../qml/components/ToolCard.qml" line="132"/>
         <source>Unpin %1</source>
         <translation>Desanclar %1</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="130"/>
+        <location filename="../qml/components/ToolCard.qml" line="132"/>
         <source>Pin %1</source>
         <translation>Fixar %1</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="171"/>
+        <location filename="../qml/components/ToolCard.qml" line="173"/>
         <source>Unpin tool</source>
         <translation>Eina de desanclar</translation>
     </message>
     <message>
-        <location filename="../qml/components/ToolCard.qml" line="171"/>
+        <location filename="../qml/components/ToolCard.qml" line="173"/>
         <source>Pin tool</source>
         <translation>Eina de fixar</translation>
     </message>
