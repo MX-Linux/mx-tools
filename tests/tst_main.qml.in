@@ -87,17 +87,25 @@ TestCase {
     }
 
     function test_longCategoryFitsCard() {
+        window.width = 1080 // Three columns when condensed, two when expanded.
+        window.hideCategories = false
         const category = "Long translated category ".repeat(5)
         backend.setProperty(0, "category", category)
         const grid = find(window.contentItem, item => item.cellWidth !== undefined)
         const card = grid.currentItem
         const label = find(card.contentItem, item => item.text === category.toUpperCase())
         verify(label)
+        let condensedLabelWidth = 0
         for (const condensed of [true, false]) {
             window.condensedView = condensed
-            waitForPolish(window)
+            tryCompare(card, "condensed", condensed)
+            // Wait for the text layout to reach the padded edge of the resized card.
+            tryVerify(() => label.width > condensedLabelWidth
+                      && Math.abs(label.mapToItem(card, label.width, 0).x
+                                  - (card.width - card.rightPadding)) <= 1)
             verify(label.truncated)
-            verify(label.mapToItem(card, label.width, 0).x <= card.width - card.rightPadding)
+            if (condensed)
+                condensedLabelWidth = label.width
         }
     }
 
